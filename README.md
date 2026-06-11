@@ -1,6 +1,6 @@
 # Card Memory — 分层记忆卡片插件
 
-[![Hermes](https://img.shields.io/badge/Hermes_Plugin-000000?style=flat-square)](https://hermes-agent.nousresearch.com)
+[![Hermes](https://img.shields.io/badge/Hermes_Agent-000000?style=flat-square)](https://hermes-agent.nousresearch.com)
 [![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://sqlite.org)
 [![FTS5](https://img.shields.io/badge/FTS5-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://sqlite.org/fts5.html)
 [![DeepSeek V4 Flash](https://img.shields.io/badge/DeepSeek_V4_Flash-4F6BED?style=flat-square&logo=deepseek&logoColor=white)](https://deepseek.com)
