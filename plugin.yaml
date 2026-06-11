@@ -1,0 +1,15 @@
+name: card_memory
+version: 1.0.0
+description: |
+  分层记忆卡片系统。两层结构：标题索引（轻量 list）→ 详细内容（按需 read）。
+  SQLite + FTS5，无 auto-recall，无 hooks，完全手动按需读写。
+  支持定时 cron "Dream" 任务由 LLM 驱动进行合并优化。
+provides_tools:
+  - card_memory_list
+  - card_memory_read
+  - card_memory_add
+  - card_memory_update
+  - card_memory_search
+  - card_memory_delete
+config:
+  db_path: ~/.hermes/card-memory/cards.db
